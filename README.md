@@ -43,7 +43,7 @@ Các chỉ số được tính trên cùng tập kiểm tra lịch sử với th
 | [website/](website/) | Ứng dụng Flask, giao diện và kiểm thử |
 | [experiments/hourly_comparison/](experiments/hourly_comparison/) | Huấn luyện HGB cục bộ, gói mô hình và kết quả đánh giá |
 | [docs/HUONG_DAN_THU_MUC.txt](docs/HUONG_DAN_THU_MUC.txt) | Cấu trúc dự án và các lệnh tái lập |
-| [Báo cáo HGB — bản nộp](docs/reports/Bao_cao_Bike_Sharing_HGB_Ban_nop.docx) | Bản Word 67 trang, gồm bộ dữ liệu, lý thuyết và thực nghiệm |
+| [Báo cáo cuối cùng của nhóm 5](docs/reports/Bao_cao_final.docx) | Bản Word gồm dữ liệu, phương pháp, thực nghiệm và kết quả đánh giá |
 
 Chạy từ thư mục gốc để kiểm tra website hoặc tái lập thí nghiệm chọn số vòng HGB. Lần huấn luyện mới lưu kết quả trong thư mục riêng dưới `experiments/hourly_comparison/runs/`.
 
