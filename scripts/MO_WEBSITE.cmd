@@ -4,7 +4,7 @@ cd /d "%~dp0.." || exit /b 1
 title Bike Rental - HistGradientBoosting - 8002
 if not exist "website\.venv\Scripts\python.exe" (
     echo Chua co moi truong Python cua website.
-    echo Hay cai dat theo website\HUONG_DAN.txt truoc khi mo.
+    echo Hay chay scripts\CAI_DAT.cmd truoc khi mo website.
     pause
     exit /b 1
 )

@@ -4,15 +4,18 @@ Bike Rental ước lượng số lượt thuê xe đạp theo giờ từ thông 
 
 ## Chạy trên Windows
 
-Cần Git và Python 3.12 hoặc 3.13. Chạy các lệnh sau trong PowerShell khi cài lần đầu.
+Cài [Git](https://git-scm.com/downloads/win) và [Python 3.12 hoặc 3.13 bản 64 bit](https://www.python.org/downloads/windows/). Khi cài Python, chọn **Add Python to PATH**. Mở CMD hoặc PowerShell và tải nhánh chính về máy.
 
 ```powershell
 git clone --branch main --single-branch https://github.com/tung2106/Bike-Sharing.git
 cd Bike-Sharing
-.\website\setup.ps1
 ```
 
-Nhấp đúp [scripts/MO_WEBSITE.cmd](scripts/MO_WEBSITE.cmd) hoặc chạy `.\website\start.ps1` từ thư mục gốc. Giữ cửa sổ máy chủ mở khi sử dụng. Website chạy tại [http://127.0.0.1:8002/](http://127.0.0.1:8002/).
+1. **Lần đầu trên mỗi máy**, mở thư mục `scripts` và nhấp đúp [CAI_DAT.cmd](scripts/CAI_DAT.cmd). Cần Internet để tải thư viện. Tệp này tạo môi trường riêng `website/.venv`, cài các thư viện trong `website/requirements.txt` và chạy kiểm thử với mô hình HGB đã huấn luyện.
+2. **Khi thấy `Cai dat thanh cong`**, nhấp đúp [MO_WEBSITE.cmd](scripts/MO_WEBSITE.cmd). Trình duyệt sẽ mở [Bike Rental](http://127.0.0.1:8002/). Giữ cửa sổ máy chủ mở trong lúc sử dụng. Nhấn `Ctrl+C` để dừng.
+3. **Những lần sau**, chỉ cần mở `MO_WEBSITE.cmd`. Chạy lại bộ cài nếu thư viện thay đổi. Bộ cài dùng lại môi trường hợp lệ và không huấn luyện lại mô hình.
+
+Nếu máy báo thiếu Python, kiểm tra phiên bản 64 bit và mở lại bộ cài sau khi cài Python. Nếu đã chép cả thư mục từ máy khác, hãy đổi tên thư mục `website/.venv` cũ trước khi chạy bộ cài. Môi trường này chỉ dùng trên máy đã tạo nó.
 
 Trong **Dự đoán theo giờ**, thử ngày **13/09/2012** lúc **08:00**, thời tiết quang đãng, nhiệt độ **22 °C**, nhiệt độ cảm nhận **23 °C**, độ ẩm **65%**, gió **10 km/h** và bỏ chọn ngày lễ. Web hiển thị **717 lượt** cho giờ đã chọn, kèm biểu đồ 24 giờ. Mục **Giờ cao điểm** xếp ba khung giờ theo số lượt ước lượng.
 

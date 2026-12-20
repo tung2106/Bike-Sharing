@@ -1,9 +1,10 @@
 CẤU TRÚC DỰ ÁN BIKE SHARING
 
 CHẠY DEMO TRÊN MÁY
-Từ thư mục gốc của dự án, mở scripts\MO_WEBSITE.cmd để chạy
+Lần đầu trên Windows, cài Python 3.12 hoặc 3.13 bản 64 bit rồi nhấp đúp
+scripts\CAI_DAT.cmd để tạo môi trường, cài thư viện và kiểm thử.
+Sau khi cài thành công, mở scripts\MO_WEBSITE.cmd để chạy
 HistGradientBoosting 400 vòng tại http://127.0.0.1:8002/.
-Lần đầu có thể cài môi trường bằng website\setup.ps1.
 website\start.ps1 cũng mở HGB ở cổng 8002. Xem Random Forest trong mục Đánh giá mô hình.
 
 HUẤN LUYỆN HGB TRÊN MÁY
@@ -19,7 +20,7 @@ trong website/model_config.py. Khi train xong, kiểm tra kết quả trước k
 
 THƯ MỤC ĐANG DÙNG
   website/                     Flask, giao diện, kiểm thử và môi trường .venv.
-  scripts/                     File mở web Windows và script tiền xử lý.
+  scripts/                     Bộ cài, tệp mở web Windows và mã tiền xử lý.
   data/raw/                    Dữ liệu gốc hour.csv, day.csv và mô tả.
   data/processed/              Dữ liệu đã chia và báo cáo tiền xử lý.
   training/model_utils.py      Hàm dùng chung cho các thí nghiệm chạy trên máy.

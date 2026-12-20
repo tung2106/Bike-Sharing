@@ -11,6 +11,9 @@ Chạy lại thí nghiệm số vòng HGB từ thư mục gốc:
     .\website\.venv\Scripts\python.exe -B experiments\hourly_comparison\train_hgb_rounds.py
 
 CHẠY TRÊN WINDOWS
+Lần đầu, cài Python 3.12 hoặc 3.13 bản 64 bit rồi nhấp đúp scripts\CAI_DAT.cmd.
+Bộ cài cần Internet, tạo website\.venv, cài thư viện rồi chạy kiểm thử.
+Khi thấy "Cai dat thanh cong", bạn có thể mở web mà không phải huấn luyện lại.
 Trong thư mục dự án, nhấp đúp scripts\MO_WEBSITE.cmd để mở bản HistGradientBoosting ở http://127.0.0.1:8002/.
 Chương trình tự khởi động máy chủ và mở giao diện trên trình duyệt mặc định.
 Không cần gõ hoặc lưu link, không mở trực tiếp templates/index.html.
@@ -18,8 +21,7 @@ Giữ cửa sổ máy chủ mở khi dùng; nhấn Ctrl+C để dừng.
 Nếu Bike Rental đã chạy, file mở giao diện hiện có, không tạo máy chủ thứ hai.
 Website dùng mô hình và tài nguyên cục bộ, không cần Internet sau khi cài thư viện.
 
-Nếu chưa cài đặt, mở PowerShell trong thư mục website và chạy setup.ps1 một lần.
-Cách khởi động khác:
+Cách cài đặt và khởi động khác bằng PowerShell
 Mở PowerShell trong thư mục website:
     .\setup.ps1
     .\start.ps1

@@ -1,3 +1,5 @@
+scripts/*.cmd text eol=crlf
+
 # Match the CSV bytes recorded in the saved HGB run's provenance.
 data/raw/hour.csv text eol=crlf
 experiments/hourly_comparison/runs/20261111T160820094592Z_hgb_rounds/test_predictions.csv text eol=crlf
